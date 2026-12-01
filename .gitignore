@@ -1,0 +1,16 @@
+# Build
+target/
+out/
+bin/
+
+# Dados gerados pela aplicação (apague para voltar aos dados de demonstração)
+dados.dat
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store

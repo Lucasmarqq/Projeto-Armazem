@@ -45,9 +45,3 @@ src/main/resources/view/   telas FXML e CSS
 docs/diagrama-uml.md       diagrama de classes
 ```
 
-## Telas
-
-![Login](docs/telas/login.png)
-![Gerente](docs/telas/gerente.png)
-![Formulário de produto](docs/telas/form-bebida.png)
-![Cliente](docs/telas/cliente.png)
